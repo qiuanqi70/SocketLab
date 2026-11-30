@@ -1,0 +1,7 @@
+# 构建产物
+build/
+out/
+*.obj
+*.pdb
+*.ilk
+*.exe
