@@ -1,7 +1,6 @@
-# 构建产物
+# 构建中间产物（client.exe 是实验提交物，需要入库，故意不忽略）
 build/
 out/
 *.obj
 *.pdb
 *.ilk
-*.exe
