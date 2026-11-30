@@ -54,7 +54,7 @@ using namespace socketlab;
 // ---------------------------------------------------------------------------
 
 constexpr const char* kDefaultServerIp = "127.0.0.1";
-constexpr uint16_t kDefaultServerPort = 8888;  // TODO: 改成你的学号后四位
+constexpr uint16_t kDefaultServerPort = 5004;  // 学号后四位，与服务端监听端口一致
 constexpr int kConnectTimeoutMs = 5000;        // connect 超时
 constexpr int kRequestTimeoutMs = 3000;        // 等待响应超时
 constexpr DWORD kRecvPollMs = 500;             // recv 超时轮询间隔
